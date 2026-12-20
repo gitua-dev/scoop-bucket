@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/gitua-dev/purrmit/releases/download/v0.1.0/purrmit_0.1.0_windows_amd64.zip",
+            "bin": [
+                "purrmit.exe"
+            ],
+            "hash": "b72002f8154b4fe1ea9738c63dbc41d55f49b0e4f027956c831fd543ff494400"
+        },
+        "arm64": {
+            "url": "https://github.com/gitua-dev/purrmit/releases/download/v0.1.0/purrmit_0.1.0_windows_arm64.zip",
+            "bin": [
+                "purrmit.exe"
+            ],
+            "hash": "b6a29b4beb562f8d81ff201045d2aec5eba6eefdad66e3818054ae705cdb3b5c"
+        }
+    },
+    "homepage": "https://github.com/gitua-dev/purrmit",
+    "license": "Apache-2.0",
+    "description": "Plain-language permissions center for AI agent extensions"
+}
