@@ -1,19 +1,19 @@
 {
-    "version": "0.1.5",
+    "version": "0.1.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gitua-dev/purrmit/releases/download/v0.1.5/purrmit_0.1.5_windows_amd64.zip",
+            "url": "https://github.com/gitua-dev/purrmit/releases/download/v0.1.6/purrmit_0.1.6_windows_amd64.zip",
             "bin": [
                 "purrmit.exe"
             ],
-            "hash": "f2e1562732e335a05345510202a8493259abf78f5804079aeec14b0728176ce9"
+            "hash": "26cf0e5a2a1c1e4ef704781148536b54184a03d1547965ae6b3a068f3d80e05d"
         },
         "arm64": {
-            "url": "https://github.com/gitua-dev/purrmit/releases/download/v0.1.5/purrmit_0.1.5_windows_arm64.zip",
+            "url": "https://github.com/gitua-dev/purrmit/releases/download/v0.1.6/purrmit_0.1.6_windows_arm64.zip",
             "bin": [
                 "purrmit.exe"
             ],
-            "hash": "77e896b111e92bdc4c9c495ecbff7339b8435f556d4d11d664ce7753a97bf1ff"
+            "hash": "8494b7dccaee117cc6d095b537c9bbdbd9aede0f54d3227b14dd2f04eb96d396"
         }
     },
     "homepage": "https://github.com/gitua-dev/purrmit",
